@@ -1,0 +1,61 @@
+/* Admin CSS for Plugin Directory */
+.plugin-directory-admin-card {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.plugin-directory-field-group {
+    margin-bottom: 20px;
+}
+
+.plugin-directory-field-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #1a202c;
+}
+
+.plugin-directory-field-group input[type="text"],
+.plugin-directory-field-group input[type="email"],
+.plugin-directory-field-group input[type="url"],
+.plugin-directory-field-group input[type="number"],
+.plugin-directory-field-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e0;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: #f8fafc;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.plugin-directory-field-group input:focus,
+.plugin-directory-field-group textarea:focus {
+    border-color: #4299e1;
+    box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.1);
+    outline: none;
+    background-color: #fff;
+}
+
+.plugin-directory-checkbox-group {
+    display: flex;
+    align-items: center;
+    padding-top: 10px;
+    border-top: 1px solid #edf2f7;
+}
+
+.plugin-directory-checkbox-group label {
+    margin-bottom: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.plugin-directory-checkbox-group input[type="checkbox"] {
+    margin-right: 10px;
+    width: 18px;
+    height: 18px;
+}

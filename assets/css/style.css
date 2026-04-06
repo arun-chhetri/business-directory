@@ -1,0 +1,368 @@
+/* Final Refined Frontend CSS for Plugin Directory */
+:root {
+    --pd-yellow: #ffb900;
+    --pd-dark: #2d3748;
+    --pd-gray-text: #718096;
+    --pd-border: #e2e8f0;
+    --pd-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+    --pd-shadow-hover: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.plugin-directory-container {
+    max-width: 1100px;
+    margin: 40px auto;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: var(--pd-dark);
+    padding: 0 20px;
+}
+
+.plugin-directory-main-wrapper {
+    display: flex;
+    gap: 30px;
+}
+
+/* Sidebar Filter (Left) */
+.plugin-directory-sidebar {
+    flex: 0 0 280px;
+}
+
+.plugin-directory-filter-section {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid var(--pd-border);
+    border-radius: 8px;
+}
+
+.sidebar-title {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.filter-field {
+    margin-bottom: 15px;
+}
+
+.filter-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--pd-gray-text);
+}
+
+.input-with-icon {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-with-icon .dashicons {
+    position: absolute;
+    left: 10px;
+    font-size: 18px;
+    color: #a0aec0;
+}
+
+.input-with-icon input {
+    width: 100%;
+    padding: 10px 10px 10px 38px;
+    border: 1px solid var(--pd-border);
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.btn-filter-submit {
+    width: 100%;
+    padding: 12px;
+    background: var(--pd-dark);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Results Column (Right) */
+.plugin-directory-results-column {
+    flex: 1;
+}
+
+.plugin-directory-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+/* Business Card (Horizontal) */
+.business-card.horizontal-card {
+    display: flex;
+    background: #fff;
+    border: 1px solid var(--pd-border);
+    border-radius: 12px;
+    overflow: hidden;
+    min-height: 220px;
+    box-shadow: var(--pd-shadow);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.business-card.horizontal-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--pd-shadow-hover);
+    border-color: #cbd5e0;
+}
+
+.business-card-left {
+    flex: 1;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+.business-title {
+    font-size: 26px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    color: #1a202c;
+    letter-spacing: -0.02em;
+}
+
+.business-meta-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.business-rating {
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a202c;
+}
+
+.business-rating .dashicons-star-filled {
+    color: #f6993f;
+    margin-right: 8px;
+    font-size: 22px;
+    width: 22px;
+    height: 22px;
+}
+
+.meta-divider {
+    color: #cbd5e0;
+    font-size: 20px;
+    font-weight: 300;
+}
+
+.business-category {
+    font-size: 16px;
+    font-weight: 500;
+    color: #4a5568;
+    text-transform: capitalize;
+}
+
+.business-info-list {
+    margin-bottom: 20px;
+}
+
+.business-info-item {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    color: var(--pd-dark);
+}
+
+.business-info-item .dashicons {
+    margin-right: 12px;
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+    color: #a0aec0;
+}
+
+.business-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: auto;
+}
+
+.btn {
+    padding: 10px 22px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    filter: brightness(0.95);
+    transform: scale(1.02);
+}
+
+.btn-view-details,
+.btn-call-now {
+    background: var(--pd-yellow);
+    color: #000;
+}
+
+/* Right Side: Image */
+.business-card-right {
+    flex: 0 0 42%;
+    position: relative;
+    overflow: hidden;
+}
+
+.business-image-wrapper {
+    height: 100%;
+}
+
+.business-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    mask-image: linear-gradient(to right, transparent 0%, black 15%);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 15%);
+}
+
+/* Single Business Page Styles */
+.business-single-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.business-single-header {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.business-single-image {
+    flex: 0 0 350px;
+}
+
+.business-single-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.business-single-main-info {
+    flex: 1;
+}
+
+.business-single-main-info h1 {
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    color: #1a202c;
+    letter-spacing: -0.02em;
+}
+
+.business-contact-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    gap: 10px;
+}
+
+.contact-item .dashicons {
+    font-size: 20px;
+    color: var(--pd-dark);
+}
+
+.business-single-description {
+    padding-top: 30px;
+    border-top: 2px solid #f7fafc;
+    line-height: 1.8;
+}
+
+.business-single-actions {
+    margin-top: 40px;
+    display: flex;
+    gap: 20px;
+}
+
+.btn-back {
+    background: #f1f5f9;
+    color: #334155;
+    border: 1px solid var(--pd-border);
+}
+
+/* Pagination */
+.plugin-directory-pagination {
+    margin-top: 30px;
+    display: flex;
+    gap: 8px;
+}
+
+.plugin-directory-pagination .page-numbers {
+    padding: 10px 18px;
+    border: 1px solid var(--pd-border);
+    border-radius: 8px;
+    background: #fff;
+    text-decoration: none;
+    color: var(--pd-dark);
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.plugin-directory-pagination .page-numbers:hover:not(.current) {
+    background: #f7fafc;
+    border-color: #cbd5e0;
+}
+
+.plugin-directory-pagination .page-numbers.current {
+    background: var(--pd-yellow);
+    border-color: var(--pd-yellow);
+}
+
+/* Mobile */
+@media (max-width: 800px) {
+    .plugin-directory-main-wrapper {
+        flex-direction: column;
+    }
+
+    .business-card.horizontal-card {
+        flex-direction: column;
+    }
+
+    .business-image-wrapper img {
+        mask-image: linear-gradient(to bottom, transparent 0%, black 15%);
+        -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 15%);
+    }
+
+    .business-card-right {
+        order: -1;
+        height: 200px;
+    }
+
+    .business-single-header {
+        flex-direction: column;
+    }
+
+    .business-single-image {
+        flex: none;
+    }
+}
